@@ -1,0 +1,104 @@
+body {
+    background-color:rgb(236, 255, 167)}
+
+#logo {
+    float:left; 
+    padding: 20px 0px;}
+#icons  {
+    float:right; 
+    padding: 20px 0px;}
+
+#navb {
+    clear:both; 
+    border-top: solid black 1px; 
+    border-bottom: solid black 1px; 
+    padding: 15px;}
+#navb a:hover {color: rgb(255, 0, 0);}
+#navb a {
+    color: rgb(179, 255, 0); 
+    text-decoration-line:none;}
+#navb a:visited {
+    color: rgb(44, 42, 25);}
+
+#banner {
+    width:1000px; 
+    height:200; 
+    margin-top: 10px; }
+
+
+#welcome {
+    font-family: Arial; 
+    color:rgb(255, 0, 0); 
+    border-bottom: solid black 1px; }
+
+#leftcontent {
+    font-family:Arial; 
+    width:615px; 
+    float:left; }
+#leftcontent img {
+    border:solid black 1px; 
+    float:center;}
+
+
+#news {
+    font-family: Arial; 
+    float:right; width: 260px; 
+    font-size:medium;}
+#news h3 {color:rgb(72, 0, 255); }
+
+#footer {clear:both; 
+    text-align: center; 
+    padding: 1px 25px; 
+    border-top: solid black 1px; 
+    margin-top: 20px;}
+
+#kotak {width:900px; background-color: white; margin: auto;}
+#anotherkotak {width: 1020px; height: 150%; background-color: rgb(255, 255, 255); margin: auto;}
+
+#navb a {padding: 10px 20px;}
+
+#box2 {
+    width: 900px; 
+    background-color: white; 
+    margin: auto;}
+#box {width: 1020px; 
+    height: 150%; 
+    background-color: rgb(255, 255, 255); 
+    margin: auto;}
+
+
+#modern { 
+    float: left; 
+    width: 250px;  
+    margin-left: 10px;
+    border-top: 20px solid rgb(82, 35, 35);
+    background: #b5b3b3;
+    padding: 10px;
+    margin-bottom: 15px;
+    
+
+}
+
+#traditional {
+    float: left;
+    width: 250px;
+    margin-left: 10px;
+    border-top: 20px solid rgb(82, 35, 35);
+    background: #b5b3b3;
+    padding: 10px;
+}
+
+#contemporary {
+    float: left;
+    width: 250px;
+    margin-left: 10px;
+    border-top: 20px solid rgb(82, 35, 35);
+    background: #b5b3b3;
+    padding: 10px;
+}
+
+#content2 {padding-bottom: 20px;}
+
+
+    
+
